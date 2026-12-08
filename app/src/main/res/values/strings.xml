@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Travel App</string>
+    <string name="tab_home">首页</string>
+    <string name="tab_discover">发现</string>
+    <string name="tab_map">地图</string>
+    <string name="tab_itinerary">行程</string>
+    <string name="tab_community">社区</string>
+    <string name="tab_profile">我的</string>
+    <string name="home_title">去哪里旅行？</string>
+    <string name="home_intro">从发现目的地开始，把想去的地方安排进自己的行程。</string>
+    <string name="home_discover">探索目的地</string>
+    <string name="home_itinerary">查看行程入口</string>
+    <string name="discover_placeholder">目的地和旅行攻略将在这里展示。</string>
+    <string name="map_placeholder">景点、美食和路线将在地图接入后展示。</string>
+    <string name="itinerary_placeholder">你的旅行计划将在这里展示。</string>
+    <string name="community_placeholder">旅行分享和互动将在这里展示。</string>
+    <string name="profile_placeholder">个人资料、收藏和旅行足迹将在这里展示。</string>
+    <string name="state_loading">正在加载</string>
+    <string name="travel_state_empty">暂无内容</string>
+    <string name="state_retry">重试</string>
+    <string name="error_network">网络请求失败，请检查连接后重试。</string>
+    <string name="error_authentication">请登录后继续。</string>
+    <string name="error_forbidden">当前账号无权执行此操作。</string>
+    <string name="error_http">服务暂时无法完成请求。</string>
+    <string name="error_invalid_response">无法读取服务响应。</string>
+</resources>

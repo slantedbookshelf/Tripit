@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.TravelApp" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#111613</item>
+    </style>
+</resources>
